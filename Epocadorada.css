@@ -1,0 +1,38 @@
+a{
+  text-decoration: none;
+  color:white;
+  list-style: none;
+}
+
+body{
+  background-color:darkblue;
+  color:white;
+}
+h1{
+  color:white;
+  text-align: center;
+}
+nav ul{
+  display: flex;
+  gap:40px;
+}
+
+h4{
+  color:white;
+}
+img{
+width:200px; 
+height:200px;
+border-radius:50%;
+  object-fit: cover;
+
+}
+h2{
+  color:gold;
+}
+header{
+  background-color:blue;
+  color: white;
+  justify-content: space-between;
+  align-items: center;
+}

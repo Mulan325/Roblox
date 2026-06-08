@@ -1,0 +1,22 @@
+a{
+  text-decoration: none;
+  color:gold;
+  list-style: none;
+  align-items: center;
+}
+
+nav ul{
+  display: flex;
+  justify-content: space-between;
+  gap:40px;
+}
+body{
+  background-color: darkblue;
+  color:white;
+}
+header{
+  background-color:blue;
+  color: white;
+  justify-content: space-between;
+  align-items: center;
+}
